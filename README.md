@@ -72,9 +72,9 @@ _Auto-updated every Monday via GitHub Actions._
 | --- | --- |
 | ### [Utishtha](https://github.com/VishnuNambiar0602/Utishtha)<br>No description provided.<br>**Language:** TypeScript<br>**⭐ 0 · 🍴 4 · 👀 0 · 📈 16** | ### [AccessiFlow](https://github.com/VishnuNambiar0602/AccessiFlow)<br>No description provided.<br>**Language:** Not specified<br>**⭐ 0 · 🍴 0 · 👀 0 · 📈 12** |
 | ### [burgers-fno-service](https://github.com/VishnuNambiar0602/burgers-fno-service)<br>No description provided.<br>**Language:** Python<br>**⭐ 0 · 🍴 0 · 👀 0 · 📈 10** | ### [Vishnu_portfolio](https://github.com/VishnuNambiar0602/Vishnu_portfolio)<br>No description provided.<br>**Language:** TypeScript<br>**⭐ 0 · 🍴 0 · 👀 0 · 📈 10** |
-| ### [Edulearn](https://github.com/VishnuNambiar0602/Edulearn)<br>No description provided.<br>**Language:** JavaScript<br>**⭐ 0 · 🍴 0 · 👀 0 · 📈 10** | ### [hercules](https://github.com/VishnuNambiar0602/hercules)<br>No description provided.<br>**Language:** Python<br>**⭐ 0 · 🍴 0 · 👀 0 · 📈 10** |
+| ### [Edulearn](https://github.com/VishnuNambiar0602/Edulearn)<br>No description provided.<br>**Language:** JavaScript<br>**⭐ 0 · 🍴 0 · 👀 0 · 📈 10** | ### [TEDR](https://github.com/VishnuNambiar0602/TEDR)<br>No description provided.<br>**Language:** Python<br>**⭐ 0 · 🍴 1 · 👀 0 · 📈 10** |
 
 <!-- TOP_PROJECTS_SHOWCASE:START -->
-<!-- Last updated: 2026-12-21T13:52:42.548Z -->
+<!-- Last updated: 2026-12-28T15:11:58.474Z -->
 <!-- TOP_PROJECTS_SHOWCASE:END -->
 <!-- TOP_PROJECTS_SECTION_END -->
